@@ -3143,10 +3143,10 @@
     "author_ids": [
       "01a1f960-5aa4-765c-baaf-d45a5df06226"
     ],
-    "read": false,
-    "rating": null,
-    "started": "",
-    "finished": "",
+    "read": true,
+    "rating": 8,
+    "started": "01.12.2026",
+    "finished": "06.12.2026",
     "pages": 256,
     "publication_year": 2015,
     "publication_country": "РФ",
