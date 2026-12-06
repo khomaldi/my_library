@@ -3248,6 +3248,226 @@
     "purchased_at": "10.11.2026"
   },
   {
+    "id": "01a24d5b-8a96-748b-8e33-fcf28df4bd3e",
+    "title": "Делай же что-нибудь. 4-е издание",
+    "author_ids": [
+      "01a12bc0-e2ef-71a9-aacd-30fc9bf8be85"
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": 140,
+    "publication_year": 2022,
+    "publication_country": "РБ",
+    "publisher_id": "01a12bc6-7a12-722f-a2f1-cb758b22a861",
+    "isbn": "978-985-7299-42-3",
+    "cover_url": "./assets/book_covers/keving_deiang_delai_zhe_chto-nibud.webp",
+    "category_ids": [
+      "01a12c18-4097-70cc-9a0c-d90a2623a5eb"
+    ],
+    "ebook_id": "",
+    "purchased_at": "27.11.2026"
+  },
+  {
+    "id": "01a24d67-9d13-76df-be2e-754a8967dcfe",
+    "title": "Лидеру малой группы",
+    "author_ids": [
+      "01a24d65-54f7-73fc-b2c3-5cd066aaf969"
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": 176,
+    "publication_year": 2026,
+    "publication_country": "РФ",
+    "publisher_id": "01a24d66-7c43-737d-adc8-f727566ebc09",
+    "isbn": "978-5-7454-1983-6",
+    "cover_url": "./assets/book_covers/vladislav_treskin_lideru_maloi_gruppy.webp",
+    "category_ids": [
+      "01a12c18-4097-70cc-9a0c-d90a2623a5eb"
+    ],
+    "ebook_id": "",
+    "purchased_at": "27.11.2026"
+  },
+  {
+    "id": "01a24d7b-0b03-740d-b1f6-2efdbf956571",
+    "title": "Благословенный и безграничный Бог",
+    "author_ids": [
+      "01a24d6a-d52a-745d-a2f8-84170889c74e"
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": 192,
+    "publication_year": 2025,
+    "publication_country": "РФ",
+    "publisher_id": "01a13197-5e9c-7599-ac6a-7a99e26052bf",
+    "isbn": "978-5-7454-1966-9",
+    "cover_url": "./assets/book_covers/dzhordzh_svinnok_blagoslovennyi_i_bezgranichnyi_Bog.webp",
+    "category_ids": [
+      "01a12c18-4097-70cc-9a0c-d90a2623a5eb"
+    ],
+    "ebook_id": "",
+    "purchased_at": "27.11.2026"
+  },
+  {
+    "id": "",
+    "title": "",
+    "author_ids": [
+      ""
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": null,
+    "publication_year": ,
+    "publication_country": "",
+    "publisher_id": "",
+    "isbn": "",
+    "cover_url": "./assets/book_covers/",
+    "category_ids": [
+      ""
+    ],
+    "ebook_id": "",
+    "purchased_at": ""
+  },
+  {
+    "id": "",
+    "title": "",
+    "author_ids": [
+      ""
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": null,
+    "publication_year": ,
+    "publication_country": "",
+    "publisher_id": "",
+    "isbn": "",
+    "cover_url": "./assets/book_covers/",
+    "category_ids": [
+      ""
+    ],
+    "ebook_id": "",
+    "purchased_at": ""
+  },
+  {
+    "id": "",
+    "title": "",
+    "author_ids": [
+      ""
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": null,
+    "publication_year": ,
+    "publication_country": "",
+    "publisher_id": "",
+    "isbn": "",
+    "cover_url": "./assets/book_covers/",
+    "category_ids": [
+      ""
+    ],
+    "ebook_id": "",
+    "purchased_at": ""
+  },
+  {
+    "id": "",
+    "title": "",
+    "author_ids": [
+      ""
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": null,
+    "publication_year": ,
+    "publication_country": "",
+    "publisher_id": "",
+    "isbn": "",
+    "cover_url": "./assets/book_covers/",
+    "category_ids": [
+      ""
+    ],
+    "ebook_id": "",
+    "purchased_at": ""
+  },
+  {
+    "id": "",
+    "title": "",
+    "author_ids": [
+      ""
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": null,
+    "publication_year": ,
+    "publication_country": "",
+    "publisher_id": "",
+    "isbn": "",
+    "cover_url": "./assets/book_covers/",
+    "category_ids": [
+      ""
+    ],
+    "ebook_id": "",
+    "purchased_at": ""
+  },
+  {
+    "id": "",
+    "title": "",
+    "author_ids": [
+      ""
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": null,
+    "publication_year": ,
+    "publication_country": "",
+    "publisher_id": "",
+    "isbn": "",
+    "cover_url": "./assets/book_covers/",
+    "category_ids": [
+      ""
+    ],
+    "ebook_id": "",
+    "purchased_at": ""
+  },
+  {
+    "id": "",
+    "title": "",
+    "author_ids": [
+      ""
+    ],
+    "read": false,
+    "rating": null,
+    "started": "",
+    "finished": "",
+    "pages": null,
+    "publication_year": ,
+    "publication_country": "",
+    "publisher_id": "",
+    "isbn": "",
+    "cover_url": "./assets/book_covers/",
+    "category_ids": [
+      ""
+    ],
+    "ebook_id": "",
+    "purchased_at": ""
+  },
+  {
     "id": "",
     "title": "",
     "author_ids": [
