@@ -3314,26 +3314,26 @@
     "purchased_at": "27.11.2026"
   },
   {
-    "id": "",
-    "title": "",
+    "id": "01a28ddd-50dd-718e-be55-63c25e217f14",
+    "title": "Former Pharisee",
     "author_ids": [
-      ""
+      "01a28ddc-2a66-73ca-b0d2-f50d6b2677ab"
     ],
-    "read": false,
-    "rating": null,
-    "started": "",
-    "finished": "",
-    "pages": null,
-    "publication_year": ,
-    "publication_country": "",
-    "publisher_id": "",
-    "isbn": "",
+    "read": true,
+    "rating": 10,
+    "started": "07.12.2026",
+    "finished": "19.12.2026",
+    "pages": 193,
+    "publication_year": 2023,
+    "publication_country": "США",
+    "publisher_id": "01a28de4-7b24-7479-aa59-7102e8083330",
+    "isbn": "979-8387944758",
     "cover_url": "./assets/book_covers/",
     "category_ids": [
-      ""
+      "01a12c18-4097-70cc-9a0c-d90a2623a5eb"
     ],
     "ebook_id": "",
-    "purchased_at": ""
+    "purchased_at": "28.08.2024"
   },
   {
     "id": "",
