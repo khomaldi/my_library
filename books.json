@@ -3336,26 +3336,26 @@
     "purchased_at": "28.08.2024"
   },
   {
-    "id": "",
-    "title": "",
+    "id": "01a297bb-e72f-76d9-893e-813ce4900485",
+    "title": "Иисус и счастье. Христианская аксиология",
     "author_ids": [
-      ""
+      "01a2949f-097c-72cf-a1a0-622d6496267c"
     ],
     "read": false,
     "rating": null,
     "started": "",
     "finished": "",
-    "pages": null,
-    "publication_year": ,
-    "publication_country": "",
-    "publisher_id": "",
-    "isbn": "",
-    "cover_url": "./assets/book_covers/",
+    "pages": 464,
+    "publication_year": 2026,
+    "publication_country": "РФ",
+    "publisher_id": "01a1322b-e1c4-758a-afba-b2819212d6d0",
+    "isbn": "978-5-88930-166-0",
+    "cover_url": "./assets/book_covers/vitailii_nakul_iisus_i_schaste.jpg",
     "category_ids": [
-      ""
+      "01a12c18-4097-70cc-9a0c-d90a2623a5eb"
     ],
     "ebook_id": "",
-    "purchased_at": ""
+    "purchased_at": "20.12.2026"
   },
   {
     "id": "",
